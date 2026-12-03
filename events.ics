@@ -1,138 +1,22 @@
 BEGIN:VCALENDAR
 VERSION:2.0
-PRODID:-//wp-events-plugin.com//7.7.1//EN
+PRODID:-//wp-events-plugin.com//7.8//EN
 TZID:Europe/London
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-UID:6729@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20261128
-DTEND;TZID=Europe/London;VALUE=DATE:20261129
-DTSTAMP:20251210T083341Z
-URL:https://www.rsobhd.net/events/central-highland-dancing-association-wes
- tpark-13/
-SUMMARY:Central Highland Dancing Association - Westpark
-DESCRIPTION:Entry form\; Central Highland Dancing Association - Westpark 28
- .11.26
-CATEGORIES:Competition
-LOCATION:Bo'Ness Academy\, .\, .\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United Kingdom;X-AP
- PLE-RADIUS=100;X-TITLE=Bo'Ness Academy:geo:0,0
-END:VEVENT
-BEGIN:VEVENT
-UID:7105@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20261128
-DTEND;TZID=Europe/London;VALUE=DATE:20261129
-DTSTAMP:20260902T123603Z
-URL:https://www.rsobhd.net/events/sollus-school-of-highland-dance-maiden-c
- ity-2/
-SUMMARY:Sollus School of Highland Dance Maiden City
-DESCRIPTION:Entry form\; Sollus School of Highland Dance Maiden City 28.11.
- 26
-CATEGORIES:Competition
-LOCATION:Fountain Primary School\, .\, Londonderry\, .\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Londonderry\, .\, Unite
- d Kingdom;X-APPLE-RADIUS=100;X-TITLE=Fountain Primary School:geo:0,0
-END:VEVENT
-BEGIN:VEVENT
-UID:6957@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20261128
-DTEND;TZID=Europe/London;VALUE=DATE:20261129
-DTSTAMP:20260923T094035Z
-URL:https://www.rsobhd.net/events/highland-dancing-basel-christmas-competi
- tion-3/
-SUMMARY:Highland Dancing Basel Christmas Competition
-DESCRIPTION:Entry form\; Highland Dancing Basel Christmas Competition UPDAT
- ED SCHEDULE 28.11.26
-CATEGORIES:Competition
-LOCATION:Aula Kirschgarten Gymnasium School\, Hermann Kinkelin Strasse 10\,
-  Basel\, Switzerland
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Hermann Kinkelin Strasse 10
- \, Basel\, Switzerland;X-APPLE-RADIUS=100;X-TITLE=Aula Kirschgarten Gymnas
- ium School:geo:0,0
-END:VEVENT
-BEGIN:VEVENT
-UID:6938@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20261128
-DTEND;TZID=Europe/London;VALUE=DATE:20261129
-DTSTAMP:20260218T150638Z
-URL:https://www.rsobhd.net/events/yvonne-milne-dance-school-christmas-crac
- ker-competition-3/
-SUMMARY:Yvonne Milne Dance School Christmas Cracker Competition
-DESCRIPTION:Entries open - 5th September @ 8am\n\nEntry form\; Yvonne Milne
-  Dance School Christmas Cracker Competition 28.11.26
-CATEGORIES:Competition
-LOCATION:Turriff Academy\, Victoria Terrace\, Turriff\, United Kingdom
-GEO:57.5362853;-2.4597764000000097
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Victoria Terrace\, Turriff\
- , United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Turriff Academy:geo:57.5362853
- ,-2.4597764000000097
-END:VEVENT
-BEGIN:VEVENT
-UID:7140@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20261129
-DTEND;TZID=Europe/London;VALUE=DATE:20261130
-DTSTAMP:20260930T095316Z
-URL:https://www.rsobhd.net/events/lothian-highland-dancing-association-cho
- reography-competition-2/
-SUMMARY:Lothian Highland Dancing Association Choreography Competition
-DESCRIPTION:Entry form\; Lothian Highland Dancing Association Choreography 
- Competition 29.11.26
-CATEGORIES:Competition
-LOCATION:Edinburgh College\, 350 W Granton Road\, Edinburgh\, EH5 1QE\, Uni
- ted Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=350 W Granton Road\, Edinbu
- rgh\, EH5 1QE\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Edinburgh Colleg
- e:geo:0,0
-END:VEVENT
-BEGIN:VEVENT
-UID:7145@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20261129
-DTEND;TZID=Europe/London;VALUE=DATE:20261130
-DTSTAMP:20261008T110659Z
-URL:https://www.rsobhd.net/events/amandas-highland-dancers-jigs-jingle-bel
- ls/
-SUMMARY:Jigs & Jingle Bells
-DESCRIPTION:Entry form\; Jigs &amp\; Jingle Bells UPDATED FORM 29.11.26
-CATEGORIES:Competition
-LOCATION:Maplefields Academy\, Tower Hill Road\, Corby\, Northants\, NN18 0
- TH\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Tower Hill Road\, Corby\, N
- orthants\, NN18 0TH\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Maplefield
- s Academy:geo:0,0
-END:VEVENT
-BEGIN:VEVENT
-UID:6916@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20261129
-DTEND;TZID=Europe/London;VALUE=DATE:20261130
-DTSTAMP:20260204T125751Z
-URL:https://www.rsobhd.net/events/tanya-horne-festival-of-highland-dance-2
- /
-SUMMARY:Tanya Horne Festival of Highland Dance
-DESCRIPTION:Entries open - 1st September\n\nEntry form\; Tanya Horne Dancer
- s Winter Festival Nov 2026 
-CATEGORIES:Competition
-LOCATION:Wick High School\, West Banks Avenue\, Wick\, KW1 5LU\, United Kin
- gdom
-GEO:58.4381514;-3.0975650000000314
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=West Banks Avenue\, Wick\, 
- KW1 5LU\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Wick High School:geo:5
- 8.4381514,-3.0975650000000314
-END:VEVENT
-BEGIN:VEVENT
-UID:7154@rsobhd.net
-DTSTART:20261129T220000Z
-DTEND:20261129T230000Z
-DTSTAMP:20261018T125608Z
-URL:https://www.rsobhd.net/events/2027-scottish-national-dance-premiership
- -steps-village-maid-and-highland-laddie-online-via-zoom/
-SUMMARY:2027 Scottish National Dance Premiership Steps - Village Maid and H
- ighland Laddie (online via Zoom)
-DESCRIPTION:Hosted by ScotDance Canada\n18:00-19:00 EDT\nLecturer: Kelly Ab
- rahart\nFurther Information: Deborah Wardrope  wardrope123@rogers.com
-CATEGORIES:Judges CPD Lecture
-LOCATION:Online via Zoom\, Online via Zoom\, Online via Zoom\, Canada
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Online via Zoom\, Online vi
- a Zoom\, Canada;X-APPLE-RADIUS=100;X-TITLE=Online via Zoom:geo:0,0
+UID:6864@rsobhd.net
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+DTSTAMP:20260114T224927Z
+URL:https://www.rsobhd.net/events/victorian-championship-3/
+SUMMARY:Victorian Championship
+DESCRIPTION:Promoter: VSCHDI
+CATEGORIES:Championship
+LOCATION:Daylesford Highland Gathering\, Victoria Park\, Daylesford\, Victo
+ ria\, Australia
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Victoria Park\, Daylesford\
+ , Victoria\, Australia;X-APPLE-RADIUS=100;X-TITLE=Daylesford Highland Gath
+ ering:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:6883@rsobhd.net
@@ -150,6 +34,38 @@ GEO:55.96181989999999;-4.6531700000000455
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Hall Station Road\, Cardoss
  \, G82 5NL\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Cardross Parish Chu
  rch Hall:geo:55.96181989999999,-4.6531700000000455
+END:VEVENT
+BEGIN:VEVENT
+UID:7068@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20261205
+DTEND;TZID=Europe/London;VALUE=DATE:20261206
+DTSTAMP:20260702T104230Z
+URL:https://www.rsobhd.net/events/skelding-school-of-highland-dancing-fest
+ ive-fling-2/
+SUMMARY:Skelding School of Highland Dancing Festive Fling
+DESCRIPTION:Entry form\; Skelding School of Highland Dancing Festive Fling 
+ 05.12.26
+CATEGORIES:Competition
+LOCATION:Beanfield Community Centre\, .\, .\, .\, .\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, .\, .\, United King
+ dom;X-APPLE-RADIUS=100;X-TITLE=Beanfield Community Centre:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7141@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20261205
+DTEND;TZID=Europe/London;VALUE=DATE:20261206
+DTSTAMP:20260930T101844Z
+URL:https://www.rsobhd.net/events/mackinnon-festival-22/
+SUMMARY:Mackinnon Festival
+DESCRIPTION:Entries open - 6th October\n\nEntry form\; Mackinnon Festival 0
+ 5.12.26
+CATEGORIES:Competition
+LOCATION:Lewis Sports Centre\, Sandwick Road\, Stornoway\, HS1 2BW\, United
+  Kingdom
+GEO:58.2083526;-6.369500600000038
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Sandwick Road\, Stornoway\,
+  HS1 2BW\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Lewis Sports Centre:g
+ eo:58.2083526,-6.369500600000038
 END:VEVENT
 BEGIN:VEVENT
 UID:6710@rsobhd.net
@@ -179,53 +95,6 @@ CATEGORIES:Competition
 LOCATION:Phipps Hall\, .\, Beauly\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Beauly\, United Kingdom
  ;X-APPLE-RADIUS=100;X-TITLE=Phipps Hall:geo:0,0
-END:VEVENT
-BEGIN:VEVENT
-UID:7141@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20261205
-DTEND;TZID=Europe/London;VALUE=DATE:20261206
-DTSTAMP:20260930T101844Z
-URL:https://www.rsobhd.net/events/mackinnon-festival-22/
-SUMMARY:Mackinnon Festival
-DESCRIPTION:Entries open - 6th October\n\nEntry form\; Mackinnon Festival 0
- 5.12.26
-CATEGORIES:Competition
-LOCATION:Lewis Sports Centre\, Sandwick Road\, Stornoway\, HS1 2BW\, United
-  Kingdom
-GEO:58.2083526;-6.369500600000038
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Sandwick Road\, Stornoway\,
-  HS1 2BW\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Lewis Sports Centre:g
- eo:58.2083526,-6.369500600000038
-END:VEVENT
-BEGIN:VEVENT
-UID:7068@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20261205
-DTEND;TZID=Europe/London;VALUE=DATE:20261206
-DTSTAMP:20260702T104230Z
-URL:https://www.rsobhd.net/events/skelding-school-of-highland-dancing-fest
- ive-fling-2/
-SUMMARY:Skelding School of Highland Dancing Festive Fling
-DESCRIPTION:Entry form\; Skelding School of Highland Dancing Festive Fling 
- 05.12.26
-CATEGORIES:Competition
-LOCATION:Beanfield Community Centre\, .\, .\, .\, .\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, .\, .\, United King
- dom;X-APPLE-RADIUS=100;X-TITLE=Beanfield Community Centre:geo:0,0
-END:VEVENT
-BEGIN:VEVENT
-UID:6864@rsobhd.net
-DTSTART;VALUE=DATE:20261205
-DTEND;VALUE=DATE:20261206
-DTSTAMP:20260114T224927Z
-URL:https://www.rsobhd.net/events/victorian-championship-3/
-SUMMARY:Victorian Championship
-DESCRIPTION:Promoter: VSCHDI
-CATEGORIES:Championship
-LOCATION:Daylesford Highland Gathering\, Victoria Park\, Daylesford\, Victo
- ria\, Australia
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Victoria Park\, Daylesford\
- , Victoria\, Australia;X-APPLE-RADIUS=100;X-TITLE=Daylesford Highland Gath
- ering:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:6762@rsobhd.net
@@ -310,20 +179,17 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Online via Zoom\, Online vi
  a Zoom\, United States;X-APPLE-RADIUS=100;X-TITLE=Online via Zoom:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
-UID:6891@rsobhd.net
+UID:6738@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20261212
 DTEND;TZID=Europe/London;VALUE=DATE:20261213
-DTSTAMP:20260121T093351Z
-URL:https://www.rsobhd.net/events/kirknarra-school-of-dance/
-SUMMARY:Kirknarra School of Dance
-DESCRIPTION:Entries open - 5th November @ 9am\n\nEntry form\; Kirknarra Hig
- hland Dancing Competition 12.12.26
+DTSTAMP:20251210T141334Z
+URL:https://www.rsobhd.net/events/tayside-hda-monikie-festival-6/
+SUMMARY:Tayside HDA - Monikie Festival
+DESCRIPTION:Entry form\; Tayside HDA - Monikie Festival 12.12.26
 CATEGORIES:Competition
-LOCATION:Annalong Presbyterian Church Hall\, Kilkeel Road\, Annalong\, Newr
- y\, BT34 4TH\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Kilkeel Road\, Annalong\, N
- ewry\, BT34 4TH\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Annalong Presb
- yterian Church Hall:geo:0,0
+LOCATION:Monikie Village Hall\, .\, Monikie\, DD5 3QA\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Monikie\, DD5 3QA\, Uni
+ ted Kingdom;X-APPLE-RADIUS=100;X-TITLE=Monikie Village Hall:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:6856@rsobhd.net
@@ -341,17 +207,20 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Hillfoot Road\, Airdrie\, U
  nited Kingdom;X-APPLE-RADIUS=100;X-TITLE=Gartlea Community Centre:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
-UID:6738@rsobhd.net
+UID:6891@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20261212
 DTEND;TZID=Europe/London;VALUE=DATE:20261213
-DTSTAMP:20251210T141334Z
-URL:https://www.rsobhd.net/events/tayside-hda-monikie-festival-6/
-SUMMARY:Tayside HDA - Monikie Festival
-DESCRIPTION:Entry form\; Tayside HDA - Monikie Festival 12.12.26
+DTSTAMP:20260121T093351Z
+URL:https://www.rsobhd.net/events/kirknarra-school-of-dance/
+SUMMARY:Kirknarra School of Dance
+DESCRIPTION:Entries open - 5th November @ 9am\n\nEntry form\; Kirknarra Hig
+ hland Dancing Competition 12.12.26
 CATEGORIES:Competition
-LOCATION:Monikie Village Hall\, .\, Monikie\, DD5 3QA\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Monikie\, DD5 3QA\, Uni
- ted Kingdom;X-APPLE-RADIUS=100;X-TITLE=Monikie Village Hall:geo:0,0
+LOCATION:Annalong Presbyterian Church Hall\, Kilkeel Road\, Annalong\, Newr
+ y\, BT34 4TH\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Kilkeel Road\, Annalong\, N
+ ewry\, BT34 4TH\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Annalong Presb
+ yterian Church Hall:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7160@rsobhd.net
@@ -390,6 +259,50 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Newbigging\, Musselburgh\,
  ntre:geo:55.9406733,-3.048081899999943
 END:VEVENT
 BEGIN:VEVENT
+UID:7232@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270116
+DTEND;TZID=Europe/London;VALUE=DATE:20270117
+DTSTAMP:20261202T063004Z
+URL:https://www.rsobhd.net/events/central-florida-classic-open-championshi
+ p-7/
+SUMMARY:Central Florida Classic Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7224@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270117
+DTEND;TZID=Europe/London;VALUE=DATE:20270118
+DTSTAMP:20261126T090759Z
+URL:https://www.rsobhd.net/events/elizabeth-gollan-highland-dancers-west-e
+ dinburgh/
+SUMMARY:Elizabeth Gollan Highland Dancers - West Edinburgh
+DESCRIPTION:Entry form\; EGHD West Edinburgh Annual 17.01.27
+CATEGORIES:Competition
+LOCATION:Armadale Community Centre\, 7 North Street\, Armadale\, EH48 3QB\,
+  United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=7 North Street\, Armadale\,
+  EH48 3QB\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Armadale Community C
+ entre:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7309@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270117
+DTEND;TZID=Europe/London;VALUE=DATE:20270118
+DTSTAMP:20261203T091023Z
+URL:https://www.rsobhd.net/events/central-florida-classic-scottish-nationa
+ l-dance-premiership-4/
+SUMMARY:Central Florida Classic Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7147@rsobhd.net
 DTSTART:20270117T220000Z
 DTEND:20270117T230000Z
@@ -403,6 +316,50 @@ CATEGORIES:Judges CPD Lecture
 LOCATION:Online via Zoom\, Online via Zoom\, Online via Zoom\, Canada
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Online via Zoom\, Online vi
  a Zoom\, Canada;X-APPLE-RADIUS=100;X-TITLE=Online via Zoom:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7244@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270122
+DTEND;TZID=Europe/London;VALUE=DATE:20270123
+DTSTAMP:20261202T162428Z
+URL:https://www.rsobhd.net/events/sollus-school-of-highland-dancing-burns-
+ twilight-competition/
+SUMMARY:Sollus School of Highland Dancing - Burns Twilight Competition
+DESCRIPTION:Entry form\; Sollus School of Highland Dancing - Burns Twilight
+  Competition 22.01.27
+CATEGORIES:Competition
+LOCATION:.\, .\, .\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United Kingdom;X-AP
+ PLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7227@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270130
+DTEND;TZID=Europe/London;VALUE=DATE:20270131
+DTSTAMP:20261202T062459Z
+URL:https://www.rsobhd.net/events/maritime-closed-championship-4/
+SUMMARY:Maritime Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7282@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270130
+DTEND;TZID=Europe/London;VALUE=DATE:20270131
+DTSTAMP:20261203T081807Z
+URL:https://www.rsobhd.net/events/kincardine-mearns-festivals-banchory-2/
+SUMMARY:Kincardine & Mearns Festivals - Banchory
+DESCRIPTION:Entry form\; Kincardine &amp\; Mearns Festivals - Banchory 30.0
+ 1.27
+CATEGORIES:Competition
+LOCATION:Bettridge Centre\, .\, Newtonhill\, United Kingdom
+GEO:57.031302;-2.1450660000000425
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Newtonhill\, United Kin
+ gdom;X-APPLE-RADIUS=100;X-TITLE=Bettridge Centre:geo:57.031302,-2.14506600
+ 00000425
 END:VEVENT
 BEGIN:VEVENT
 UID:7222@rsobhd.net
@@ -438,6 +395,50 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Queens Quay\, Aurora Ave\,
  Leisure Centre:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7257@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270206
+DTEND;TZID=Europe/London;VALUE=DATE:20270207
+DTSTAMP:20261203T053039Z
+URL:https://www.rsobhd.net/events/manitoba-open-championship-11/
+SUMMARY:Manitoba Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7313@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270213
+DTEND;TZID=Europe/London;VALUE=DATE:20270214
+DTSTAMP:20261203T094414Z
+URL:https://www.rsobhd.net/events/mary-aiken-dancing-festival-7/
+SUMMARY:Mary Aiken Dancing Festival
+DESCRIPTION:Entry form\; Mary Aiken Dancing Festival 13.02.27
+CATEGORIES:Competition
+LOCATION:Baden Powell Community Hall\, Baden Powell Road\, Turriff\, AB53 4
+ FA\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Baden Powell Road\, Turriff
+ \, AB53 4FA\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Baden Powell Commu
+ nity Hall:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7245@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270214
+DTEND;TZID=Europe/London;VALUE=DATE:20270215
+DTSTAMP:20261202T140007Z
+URL:https://www.rsobhd.net/events/tayfirth-festivals-5/
+SUMMARY:Tayfirth Festivals
+DESCRIPTION:Entry form\; Tayfirth Festivals 14.02.27
+CATEGORIES:Competition
+LOCATION:Blyth Hall\, Blyth Street\, Newport on Tay\, DD6 8DB\, United King
+ dom
+GEO:56.439887;-2.9412949000000026
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Blyth Street\, Newport on T
+ ay\, DD6 8DB\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Blyth Hall:geo:56
+ .439887,-2.9412949000000026
+END:VEVENT
+BEGIN:VEVENT
 UID:7214@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270220
 DTEND;TZID=Europe/London;VALUE=DATE:20270221
@@ -455,6 +456,60 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=5 Killinchy Street\, Comber
  n Church:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7299@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270220
+DTEND;TZID=Europe/London;VALUE=DATE:20270221
+DTSTAMP:20261203T090157Z
+URL:https://www.rsobhd.net/events/ottawa-scottish-national-dance-premiersh
+ ip/
+SUMMARY:Ottawa Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7228@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270220
+DTEND;TZID=Europe/London;VALUE=DATE:20270221
+DTSTAMP:20261202T062545Z
+URL:https://www.rsobhd.net/events/halifax-highland-open-championship-12/
+SUMMARY:Halifax Highland Open Championship
+DESCRIPTION:
+CATEGORIES:Competition
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7258@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270220
+DTEND;TZID=Europe/London;VALUE=DATE:20270221
+DTSTAMP:20261203T053123Z
+URL:https://www.rsobhd.net/events/alberta-open-championship-11/
+SUMMARY:Alberta Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7290@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270221
+DTEND;TZID=Europe/London;VALUE=DATE:20270222
+DTSTAMP:20261203T085125Z
+URL:https://www.rsobhd.net/events/citadel-scottish-national-dance-premiers
+ hip-5/
+SUMMARY:Citadel Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7212@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270221
 DTEND;TZID=Europe/London;VALUE=DATE:20270222
@@ -466,6 +521,36 @@ CATEGORIES:Competition
 LOCATION:Caledonia High School\, Admiralty Park\, Rosyth\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Admiralty Park\, Rosyth\, U
  nited Kingdom;X-APPLE-RADIUS=100;X-TITLE=Caledonia High School:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7281@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270227
+DTEND;TZID=Europe/London;VALUE=DATE:20270228
+DTSTAMP:20261203T075120Z
+URL:https://www.rsobhd.net/events/whistler-annual-highland-dancing-competi
+ tion-8/
+SUMMARY:Whistler Annual Highland Dancing Competition
+DESCRIPTION:Entry form\; Whistler Annual Highland Dancing Competition 27.02
+ .27
+CATEGORIES:Competition
+LOCATION:Tyne Youth Centre\, .\, North Shields\, NE30 4AT\, United Kingdom
+GEO:55.01518;-1.4304572999999436
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, North Shields\, NE30 4A
+ T\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Tyne Youth Centre:geo:55.015
+ 18,-1.4304572999999436
+END:VEVENT
+BEGIN:VEVENT
+UID:7233@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270227
+DTEND;TZID=Europe/London;VALUE=DATE:20270228
+DTSTAMP:20261202T063042Z
+URL:https://www.rsobhd.net/events/chicago-open-championship-11/
+SUMMARY:Chicago Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7188@rsobhd.net
@@ -497,6 +582,20 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=South Parks Road\, Glenroth
  ool:geo:56.1947049,-3.192468500000018
 END:VEVENT
 BEGIN:VEVENT
+UID:7259@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270306
+DTEND;TZID=Europe/London;VALUE=DATE:20270307
+DTSTAMP:20261203T053232Z
+URL:https://www.rsobhd.net/events/northern-central-alberta-confined-champi
+ onship-4/
+SUMMARY:Northern & Central Alberta Confined Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7219@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270306
 DTEND;TZID=Europe/London;VALUE=DATE:20270307
@@ -508,6 +607,20 @@ CATEGORIES:Competition
 LOCATION:Memorial Hall\, Albert Place\, .\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Albert Place\, .\, United K
  ingdom;X-APPLE-RADIUS=100;X-TITLE=Memorial Hall:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7294@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270314
+DTEND;TZID=Europe/London;VALUE=DATE:20270315
+DTSTAMP:20261203T085727Z
+URL:https://www.rsobhd.net/events/valley-of-strathmore-scottish-national-d
+ ance-premiership-5/
+SUMMARY:Valley of Strathmore Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United Kingdom;X-AP
+ PLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7209@rsobhd.net
@@ -529,6 +642,20 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Duke Street\, Brechin\, DD9
  s:geo:56.735204,-2.670532099999946
 END:VEVENT
 BEGIN:VEVENT
+UID:7295@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270320
+DTEND;TZID=Europe/London;VALUE=DATE:20270321
+DTSTAMP:20261203T085851Z
+URL:https://www.rsobhd.net/events/batd-scottish-national-dance-premiership
+ -6/
+SUMMARY:BATD Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United Kingdom;X-AP
+ PLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7213@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270320
 DTEND;TZID=Europe/London;VALUE=DATE:20270321
@@ -546,6 +673,33 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=18 The Square\, Clough\, BT
  0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7260@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270320
+DTEND;TZID=Europe/London;VALUE=DATE:20270321
+DTSTAMP:20261203T053331Z
+URL:https://www.rsobhd.net/events/calgary-chinook-open-championship-8/
+SUMMARY:Calgary Chinook Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7300@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270321
+DTEND;TZID=Europe/London;VALUE=DATE:20270322
+DTSTAMP:20261203T090237Z
+URL:https://www.rsobhd.net/events/energy-capital-scottish-national-dance-p
+ remiership-7/
+SUMMARY:Energy Capital Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7189@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270321
 DTEND;TZID=Europe/London;VALUE=DATE:20270322
@@ -557,6 +711,33 @@ CATEGORIES:Championship
 LOCATION:.\, .\, Newtonhill\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Newtonhill\, United Kin
  gdom;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7261@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270327
+DTEND;TZID=Europe/London;VALUE=DATE:20270328
+DTSTAMP:20261203T053439Z
+URL:https://www.rsobhd.net/events/western-canada-open-championship-10/
+SUMMARY:Western Canada Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7296@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270327
+DTEND;TZID=Europe/London;VALUE=DATE:20270328
+DTSTAMP:20261203T085943Z
+URL:https://www.rsobhd.net/events/united-kingdom-scottish-national-dance-p
+ remiership-4/
+SUMMARY:United Kingdom Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United Kingdom;X-AP
+ PLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7165@rsobhd.net
@@ -572,6 +753,90 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Musselburgh\, ;X-APPLE-
  RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7301@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270328
+DTEND;TZID=Europe/London;VALUE=DATE:20270329
+DTSTAMP:20261203T090331Z
+URL:https://www.rsobhd.net/events/interior-british-columbia-scottish-natio
+ nal-dance-premiership-7/
+SUMMARY:Interior British Columbia Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7246@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270403
+DTEND;TZID=Europe/London;VALUE=DATE:20270404
+DTSTAMP:20261202T141757Z
+URL:https://www.rsobhd.net/events/tayfirth-tartan-day-festival-3/
+SUMMARY:Tayfirth Tartan Day Festival
+DESCRIPTION:Entry form\; Tayfirth Tartan Day Festival 03.04.27
+CATEGORIES:Competition
+LOCATION:Blyth Hall\, Blyth Street\, Newport on Tay\, DD6 8DB\, United King
+ dom
+GEO:56.439887;-2.9412949000000026
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Blyth Street\, Newport on T
+ ay\, DD6 8DB\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Blyth Hall:geo:56
+ .439887,-2.9412949000000026
+END:VEVENT
+BEGIN:VEVENT
+UID:7262@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270403
+DTEND;TZID=Europe/London;VALUE=DATE:20270404
+DTSTAMP:20261203T053522Z
+URL:https://www.rsobhd.net/events/ontario-open-championship-11/
+SUMMARY:Ontario Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7263@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270403
+DTEND;TZID=Europe/London;VALUE=DATE:20270404
+DTSTAMP:20261203T053901Z
+URL:https://www.rsobhd.net/events/bc-open-championship-6/
+SUMMARY:BC Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7302@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270403
+DTEND;TZID=Europe/London;VALUE=DATE:20270404
+DTSTAMP:20261203T090414Z
+URL:https://www.rsobhd.net/events/west-coast-scottish-national-dance-premi
+ ership-6/
+SUMMARY:West Coast Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7303@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270404
+DTEND;TZID=Europe/London;VALUE=DATE:20270405
+DTSTAMP:20261203T090454Z
+URL:https://www.rsobhd.net/events/amethyst-scottish-national-dance-premier
+ ship-6/
+SUMMARY:Amethyst Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7190@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270410
 DTEND;TZID=Europe/London;VALUE=DATE:20270411
@@ -584,6 +849,87 @@ CATEGORIES:Championship
 LOCATION:.\, .\, Dalkeith\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Dalkeith\, United Kingd
  om;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7225@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270410
+DTEND;TZID=Europe/London;VALUE=DATE:20270411
+DTSTAMP:20261202T062306Z
+URL:https://www.rsobhd.net/events/sacramento-valley-open-championship-9/
+SUMMARY:Sacramento Valley Open Championship
+DESCRIPTION:
+CATEGORIES:Championship,Competition
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7229@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270410
+DTEND;TZID=Europe/London;VALUE=DATE:20270411
+DTSTAMP:20261202T062716Z
+URL:https://www.rsobhd.net/events/niagara-open-championship-in-memory-of-p
+ aulina-mcmaster-4/
+SUMMARY:Niagara Open Championship in Memory of Paulina McMaster
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7264@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270410
+DTEND;TZID=Europe/London;VALUE=DATE:20270411
+DTSTAMP:20261203T054417Z
+URL:https://www.rsobhd.net/events/northern-canadian-open-championship-9/
+SUMMARY:Northern Canadian Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7234@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270411
+DTEND;TZID=Europe/London;VALUE=DATE:20270412
+DTSTAMP:20261202T063120Z
+URL:https://www.rsobhd.net/events/florida-open-championship-8/
+SUMMARY:Florida Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7292@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270411
+DTEND;TZID=Europe/London;VALUE=DATE:20270412
+DTSTAMP:20261203T085442Z
+URL:https://www.rsobhd.net/events/sacramento-valley-scottish-national-danc
+ e-premiership-2/
+SUMMARY:Sacramento Valley Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7304@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270411
+DTEND;TZID=Europe/London;VALUE=DATE:20270412
+DTSTAMP:20261203T090604Z
+URL:https://www.rsobhd.net/events/city-of-edmonton-scottish-national-dance
+ -premiership-7/
+SUMMARY:City of Edmonton Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7215@rsobhd.net
@@ -615,6 +961,59 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Motherwell\, United Kin
  gdom;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7235@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270424
+DTEND;TZID=Europe/London;VALUE=DATE:20270425
+DTSTAMP:20261202T063208Z
+URL:https://www.rsobhd.net/events/east-regional-closed-championship-4/
+SUMMARY:East Regional Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7236@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270424
+DTEND;TZID=Europe/London;VALUE=DATE:20270425
+DTSTAMP:20261202T063325Z
+URL:https://www.rsobhd.net/events/southwest-regional-closed-championship-8
+ /
+SUMMARY:Southwest Regional Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7265@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270424
+DTEND;TZID=Europe/London;VALUE=DATE:20270425
+DTSTAMP:20261203T055333Z
+URL:https://www.rsobhd.net/events/fraser-valley-open-championship-11/
+SUMMARY:Fraser Valley Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7266@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270424
+DTEND;TZID=Europe/London;VALUE=DATE:20270425
+DTSTAMP:20261203T055413Z
+URL:https://www.rsobhd.net/events/western-ontario-open-championship-11/
+SUMMARY:Western Ontario Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7168@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270425
 DTEND;TZID=Europe/London;VALUE=DATE:20270426
@@ -628,17 +1027,18 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Aberdeen\, United Kingd
  om;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
-UID:7192@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20270508
-DTEND;TZID=Europe/London;VALUE=DATE:20270509
-DTSTAMP:20261119T121736Z
-URL:https://www.rsobhd.net/events/ayrshire-galloway-open-championship-6/
-SUMMARY:Ayrshire & Galloway Open Championship
+UID:7267@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270501
+DTEND;TZID=Europe/London;VALUE=DATE:20270502
+DTSTAMP:20261203T055706Z
+URL:https://www.rsobhd.net/events/alberta-provincial-closed-championship-6
+ /
+SUMMARY:Alberta Provincial Closed Championship
 DESCRIPTION:
 CATEGORIES:Championship
-LOCATION:.\, .\, Ayr\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Ayr\, United Kingdom;X-
- APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+LOCATION:.\, .\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, .\, Canada;X-APPLE-
+ RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7191@rsobhd.net
@@ -654,6 +1054,73 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Ayr\, United Kingdom;X-
  APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7192@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270508
+DTEND;TZID=Europe/London;VALUE=DATE:20270509
+DTSTAMP:20261119T121736Z
+URL:https://www.rsobhd.net/events/ayrshire-galloway-open-championship-6/
+SUMMARY:Ayrshire & Galloway Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, Ayr\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Ayr\, United Kingdom;X-
+ APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7268@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270508
+DTEND;TZID=Europe/London;VALUE=DATE:20270509
+DTSTAMP:20261203T055801Z
+URL:https://www.rsobhd.net/events/manitoba-closed-championship-10/
+SUMMARY:Manitoba Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7269@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270508
+DTEND;TZID=Europe/London;VALUE=DATE:20270509
+DTSTAMP:20261203T060302Z
+URL:https://www.rsobhd.net/events/new-brunswick-provincial-closed-champion
+ ship-4/
+SUMMARY:New Brunswick Provincial Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7270@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270508
+DTEND;TZID=Europe/London;VALUE=DATE:20270509
+DTSTAMP:20261203T060359Z
+URL:https://www.rsobhd.net/events/eastern-canada-open-championship-11/
+SUMMARY:Eastern Canada Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7271@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270508
+DTEND;TZID=Europe/London;VALUE=DATE:20270509
+DTSTAMP:20261203T060459Z
+URL:https://www.rsobhd.net/events/saskatchewan-provincial-closed-champions
+ hip-9/
+SUMMARY:Saskatchewan Provincial Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7169@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270509
 DTEND;TZID=Europe/London;VALUE=DATE:20270510
@@ -665,6 +1132,114 @@ CATEGORIES:Championship
 LOCATION:.\, .\, Greenock\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Greenock\, United Kingd
  om;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7305@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270509
+DTEND;TZID=Europe/London;VALUE=DATE:20270510
+DTSTAMP:20261203T090659Z
+URL:https://www.rsobhd.net/events/gladys-allen-memorial-scottish-national-
+ dance-premiership-6/
+SUMMARY:Gladys Allen Memorial Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7237@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270515
+DTEND;TZID=Europe/London;VALUE=DATE:20270516
+DTSTAMP:20261202T063408Z
+URL:https://www.rsobhd.net/events/northwest-region-closed-championship-3/
+SUMMARY:Northwest Region Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7238@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270515
+DTEND;TZID=Europe/London;VALUE=DATE:20270516
+DTSTAMP:20261202T063448Z
+URL:https://www.rsobhd.net/events/southeast-regional-closed-championship-6
+ /
+SUMMARY:Southeast Regional Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7272@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270515
+DTEND;TZID=Europe/London;VALUE=DATE:20270516
+DTSTAMP:20261203T060644Z
+URL:https://www.rsobhd.net/events/nova-scotia-closed-championship-11/
+SUMMARY:Nova Scotia Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7241@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270516
+DTEND;TZID=Europe/London;VALUE=DATE:20270517
+DTSTAMP:20261202T122739Z
+URL:https://www.rsobhd.net/events/gordon-castle-highland-games-2/
+SUMMARY:Gordon Castle Highland Games
+DESCRIPTION:Entry form\; Gordon Castle Highland Games 16.05.27
+CATEGORIES:Competition
+LOCATION:Gordon Castle\, .\, Fochabers\, United Kingdom
+GEO:57.6142474;-3.0975138000000015
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Fochabers\, United King
+ dom;X-APPLE-RADIUS=100;X-TITLE=Gordon Castle:geo:57.6142474,-3.09751380000
+ 00015
+END:VEVENT
+BEGIN:VEVENT
+UID:7239@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270522
+DTEND;TZID=Europe/London;VALUE=DATE:20270523
+DTSTAMP:20261202T063527Z
+URL:https://www.rsobhd.net/events/queen-lakes-open-championship-6/
+SUMMARY:Queen Lakes Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7273@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270522
+DTEND;TZID=Europe/London;VALUE=DATE:20270523
+DTSTAMP:20261203T060726Z
+URL:https://www.rsobhd.net/events/queen-city-open-championship-12/
+SUMMARY:Queen City Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7170@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270523
+DTEND;TZID=Europe/London;VALUE=DATE:20270524
+DTSTAMP:20261119T115556Z
+URL:https://www.rsobhd.net/events/lanarkshire-lanimer-closed-championship/
+SUMMARY:Lanarkshire Lanimer Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, Lanark\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Lanark\, United Kingdom
+ ;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7171@rsobhd.net
@@ -680,17 +1255,82 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Lanark\, United Kingdom
  ;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
-UID:7170@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20270523
-DTEND;TZID=Europe/London;VALUE=DATE:20270524
-DTSTAMP:20261119T115556Z
-URL:https://www.rsobhd.net/events/lanarkshire-lanimer-closed-championship/
-SUMMARY:Lanarkshire Lanimer Closed Championship
+UID:7240@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270529
+DTEND;TZID=Europe/London;VALUE=DATE:20270530
+DTSTAMP:20261202T063609Z
+URL:https://www.rsobhd.net/events/great-lakes-closed-championship-8/
+SUMMARY:Great Lakes Closed Championship
 DESCRIPTION:
 CATEGORIES:Championship
-LOCATION:.\, .\, Lanark\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Lanark\, United Kingdom
- ;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7247@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270529
+DTEND;TZID=Europe/London;VALUE=DATE:20270530
+DTSTAMP:20261202T144748Z
+URL:https://www.rsobhd.net/events/west-region-closed-championship/
+SUMMARY:West Region Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7274@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270529
+DTEND;TZID=Europe/London;VALUE=DATE:20270530
+DTSTAMP:20261203T060807Z
+URL:https://www.rsobhd.net/events/bc-closed-championship-7/
+SUMMARY:BC Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7275@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270529
+DTEND;TZID=Europe/London;VALUE=DATE:20270530
+DTSTAMP:20261203T060846Z
+URL:https://www.rsobhd.net/events/mid-canada-open-championship-11/
+SUMMARY:Mid-Canada Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7248@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270530
+DTEND;TZID=Europe/London;VALUE=DATE:20270531
+DTSTAMP:20261202T144824Z
+URL:https://www.rsobhd.net/events/great-lakes-open-championship-8/
+SUMMARY:Great Lakes Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7249@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270530
+DTEND;TZID=Europe/London;VALUE=DATE:20270531
+DTSTAMP:20261202T144904Z
+URL:https://www.rsobhd.net/events/pacific-open-championship/
+SUMMARY:Pacific Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7193@rsobhd.net
@@ -722,6 +1362,87 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Haughmuir\, Brechin\, Unite
  4200000001,-2.6552888999999595
 END:VEVENT
 BEGIN:VEVENT
+UID:7231@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270605
+DTEND;TZID=Europe/London;VALUE=DATE:20270606
+DTSTAMP:20261202T062916Z
+URL:https://www.rsobhd.net/events/north-island-of-new-zealand-open-champio
+ nship-3/
+SUMMARY:North Island of New Zealand Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, New Zealand
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, New Zealand;X-APPLE
+ -RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7276@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270605
+DTEND;TZID=Europe/London;VALUE=DATE:20270606
+DTSTAMP:20261203T060929Z
+URL:https://www.rsobhd.net/events/thistle-open-championship-4/
+SUMMARY:Thistle Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7277@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270605
+DTEND;TZID=Europe/London;VALUE=DATE:20270606
+DTSTAMP:20261203T061019Z
+URL:https://www.rsobhd.net/events/ontario-open-championship-12/
+SUMMARY:Ontario Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7250@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270606
+DTEND;TZID=Europe/London;VALUE=DATE:20270607
+DTSTAMP:20261202T144950Z
+URL:https://www.rsobhd.net/events/city-of-bellingham-open-championship-3/
+SUMMARY:City of Bellingham Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7306@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270606
+DTEND;TZID=Europe/London;VALUE=DATE:20270607
+DTSTAMP:20261203T090744Z
+URL:https://www.rsobhd.net/events/lord-selkirk-scottish-national-dance-pre
+ miership-6/
+SUMMARY:Lord Selkirk Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7251@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270612
+DTEND;TZID=Europe/London;VALUE=DATE:20270613
+DTSTAMP:20261202T145032Z
+URL:https://www.rsobhd.net/events/utah-scottish-festival-open-championship
+ -2/
+SUMMARY:Utah Scottish Festival Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7208@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270613
 DTEND;TZID=Europe/London;VALUE=DATE:20270614
@@ -736,21 +1457,6 @@ GEO:56.65;-3
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Strathmore\, Near Forfar\, 
  DD8 1QJ\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Glamis Castle:geo:56.6
  5,-3
-END:VEVENT
-BEGIN:VEVENT
-UID:7216@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20270619
-DTEND;TZID=Europe/London;VALUE=DATE:20270620
-DTSTAMP:20261125T141235Z
-URL:https://www.rsobhd.net/events/graham-school-of-highland-dancing-2/
-SUMMARY:Graham School of Highland Dancing
-DESCRIPTION:Entry form\; Graham School of Dance Competition 19.06.27
-CATEGORIES:Competition
-LOCATION:Langlee Community Centre\, Marigold Drive\, Langlee\, TD1 2LP\, Un
- ited Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Marigold Drive\, Langlee\, 
- TD1 2LP\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Langlee Community Cent
- re:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7172@rsobhd.net
@@ -779,6 +1485,114 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Paisley\, United Kingdo
  m;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7216@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270619
+DTEND;TZID=Europe/London;VALUE=DATE:20270620
+DTSTAMP:20261125T141235Z
+URL:https://www.rsobhd.net/events/graham-school-of-highland-dancing-2/
+SUMMARY:Graham School of Highland Dancing
+DESCRIPTION:Entry form\; Graham School of Dance Competition 19.06.27
+CATEGORIES:Competition
+LOCATION:Langlee Community Centre\, Marigold Drive\, Langlee\, TD1 2LP\, Un
+ ited Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Marigold Drive\, Langlee\, 
+ TD1 2LP\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Langlee Community Cent
+ re:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7278@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270619
+DTEND;TZID=Europe/London;VALUE=DATE:20270620
+DTSTAMP:20261203T061103Z
+URL:https://www.rsobhd.net/events/lakeshore-open-championship-2/
+SUMMARY:Lakeshore Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7279@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270619
+DTEND;TZID=Europe/London;VALUE=DATE:20270620
+DTSTAMP:20261203T061148Z
+URL:https://www.rsobhd.net/events/city-of-vancouver-open-championship-8/
+SUMMARY:City of Vancouver Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7280@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270620
+DTEND;TZID=Europe/London;VALUE=DATE:20270621
+DTSTAMP:20261203T061233Z
+URL:https://www.rsobhd.net/events/wild-rose-open-championship-2/
+SUMMARY:Wild Rose Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7297@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270620
+DTEND;TZID=Europe/London;VALUE=DATE:20270621
+DTSTAMP:20261203T090021Z
+URL:https://www.rsobhd.net/events/uka-north-region-scottish-national-dance
+ -premiership-7/
+SUMMARY:UKA North Region Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United Kingdom;X-AP
+ PLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7308@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270625
+DTEND;TZID=Europe/London;VALUE=DATE:20270626
+DTSTAMP:20261203T090938Z
+URL:https://www.rsobhd.net/events/taranaki-scottish-national-dance-premier
+ ship-2/
+SUMMARY:Taranaki Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, New Zealand
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, New Zealand;X-APPLE
+ -RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7252@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270626
+DTEND;TZID=Europe/London;VALUE=DATE:20270627
+DTSTAMP:20261202T145107Z
+URL:https://www.rsobhd.net/events/ohio-open-championship-10/
+SUMMARY:Ohio Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7289@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270626
+DTEND;TZID=Europe/London;VALUE=DATE:20270627
+DTSTAMP:20261203T084634Z
+URL:https://www.rsobhd.net/events/new-zealand-open-championship-6/
+SUMMARY:New Zealand Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, New Zealand
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, New Zealand;X-APPLE
+ -RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7194@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270627
 DTEND;TZID=Europe/London;VALUE=DATE:20270628
@@ -805,6 +1619,33 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Corby\, Corby\, United
  Kingdom;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7230@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270710
+DTEND;TZID=Europe/London;VALUE=DATE:20270711
+DTSTAMP:20261202T062802Z
+URL:https://www.rsobhd.net/events/new-scotland-open-championship-10/
+SUMMARY:New Scotland Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7253@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270710
+DTEND;TZID=Europe/London;VALUE=DATE:20270711
+DTSTAMP:20261202T145143Z
+URL:https://www.rsobhd.net/events/atlantic-international-open-championship
+ -3/
+SUMMARY:Atlantic International Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7175@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270711
 DTEND;TZID=Europe/London;VALUE=DATE:20270712
@@ -816,6 +1657,77 @@ CATEGORIES:Championship
 LOCATION:.\, .\, Corby\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Corby\, United Kingdom;
  X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7291@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270711
+DTEND;TZID=Europe/London;VALUE=DATE:20270712
+DTSTAMP:20261203T085213Z
+URL:https://www.rsobhd.net/events/highland-heart-scottish-national-dance-p
+ remiership-6/
+SUMMARY:Highland Heart Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7283@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270715
+DTEND;TZID=Europe/London;VALUE=DATE:20270716
+DTSTAMP:20261203T083851Z
+URL:https://www.rsobhd.net/events/canadian-closed-championship-11/
+SUMMARY:Canadian Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7242@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270717
+DTEND;TZID=Europe/London;VALUE=DATE:20270718
+DTSTAMP:20261202T124945Z
+URL:https://www.rsobhd.net/events/tomintoul-strathavon-games-association-2
+ /
+SUMMARY:Tomintoul & Strathavon Games Association
+DESCRIPTION:Entry form\; Tomintoul &amp\; Strathavon Games Association 17.0
+ 7.27
+CATEGORIES:Competition
+LOCATION:Public Park\, .\, Tomintoul\, United Kingdom
+GEO:57.2508291;-3.3780424999999923
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Tomintoul\, United King
+ dom;X-APPLE-RADIUS=100;X-TITLE=Public Park:geo:57.2508291,-3.3780424999999
+ 923
+END:VEVENT
+BEGIN:VEVENT
+UID:7284@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270717
+DTEND;TZID=Europe/London;VALUE=DATE:20270718
+DTSTAMP:20261203T083936Z
+URL:https://www.rsobhd.net/events/scotdance-canada-open/
+SUMMARY:ScotDance Canada Open
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7310@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270723
+DTEND;TZID=Europe/London;VALUE=DATE:20270724
+DTSTAMP:20261203T091103Z
+URL:https://www.rsobhd.net/events/scotdance-usa-scottish-national-dance-pr
+ emiership-5/
+SUMMARY:ScotDance USA Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7195@rsobhd.net
@@ -831,17 +1743,44 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Inverness\, United King
  dom;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
-UID:7223@rsobhd.net
+UID:7254@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270724
+DTEND;TZID=Europe/London;VALUE=DATE:20270725
+DTSTAMP:20261202T145418Z
+URL:https://www.rsobhd.net/events/united-states-inter-regional-closed-cham
+ pionship-8/
+SUMMARY:United States Inter-Regional Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7255@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270725
+DTEND;TZID=Europe/London;VALUE=DATE:20270726
+DTSTAMP:20261202T145501Z
+URL:https://www.rsobhd.net/events/north-american-open-championship-6/
+SUMMARY:North American Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7196@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270731
 DTEND;TZID=Europe/London;VALUE=DATE:20270801
-DTSTAMP:20261126T084539Z
-URL:https://www.rsobhd.net/events/dufftown-highland-games-4/
-SUMMARY:Dufftown Highland Games
-DESCRIPTION:Entry form\; Dufftown Highland Games 31.07.27
-CATEGORIES:Competition
-LOCATION:Mortlach School Field\, . \, Dufftown\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=. \, Dufftown\, United King
- dom;X-APPLE-RADIUS=100;X-TITLE=Mortlach School Field:geo:0,0
+DTSTAMP:20261119T122105Z
+URL:https://www.rsobhd.net/events/all-ireland-closed-championship-4/
+SUMMARY:All-Ireland Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, Comber\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Comber\, United Kingdom
+ ;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7197@rsobhd.net
@@ -857,17 +1796,31 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Comber\, United Kingdom
  ;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
-UID:7196@rsobhd.net
+UID:7223@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270731
 DTEND;TZID=Europe/London;VALUE=DATE:20270801
-DTSTAMP:20261119T122105Z
-URL:https://www.rsobhd.net/events/all-ireland-closed-championship-4/
-SUMMARY:All-Ireland Closed Championship
+DTSTAMP:20261126T084539Z
+URL:https://www.rsobhd.net/events/dufftown-highland-games-4/
+SUMMARY:Dufftown Highland Games
+DESCRIPTION:Entry form\; Dufftown Highland Games 31.07.27
+CATEGORIES:Competition
+LOCATION:Mortlach School Field\, . \, Dufftown\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=. \, Dufftown\, United King
+ dom;X-APPLE-RADIUS=100;X-TITLE=Mortlach School Field:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7285@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270731
+DTEND;TZID=Europe/London;VALUE=DATE:20270801
+DTSTAMP:20261203T084027Z
+URL:https://www.rsobhd.net/events/glengarry-highland-games-open-championsh
+ ip-10/
+SUMMARY:Glengarry Highland Games Open Championship
 DESCRIPTION:
 CATEGORIES:Championship
-LOCATION:.\, .\, Comber\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Comber\, United Kingdom
- ;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7176@rsobhd.net
@@ -909,6 +1862,34 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Musselburgh\, United Ki
  ngdom;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7243@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270807
+DTEND;TZID=Europe/London;VALUE=DATE:20270808
+DTSTAMP:20261202T130949Z
+URL:https://www.rsobhd.net/events/aberlour-strathspey-highland-games-9/
+SUMMARY:Aberlour Strathspey Highland Games
+DESCRIPTION:Entry form\; Aberlour Strathspey Highland Games 07.08.27
+CATEGORIES:Competition
+LOCATION:Alice Littler Park\, .\, Aberlour\, United Kingdom
+GEO:57.47491100000001;-3.2169830000000275
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Aberlour\, United Kingd
+ om;X-APPLE-RADIUS=100;X-TITLE=Alice Littler Park:geo:57.47491100000001,-3.
+ 2169830000000275
+END:VEVENT
+BEGIN:VEVENT
+UID:7179@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270808
+DTEND;TZID=Europe/London;VALUE=DATE:20270809
+DTSTAMP:20261119T120315Z
+URL:https://www.rsobhd.net/events/british-open-championship-12/
+SUMMARY:British Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, Musselburgh\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Musselburgh\, United Ki
+ ngdom;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7221@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270808
 DTEND;TZID=Europe/London;VALUE=DATE:20270809
@@ -924,17 +1905,18 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Keith\, AB55 5AJ\, Unit
  83400000004
 END:VEVENT
 BEGIN:VEVENT
-UID:7179@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20270808
-DTEND;TZID=Europe/London;VALUE=DATE:20270809
-DTSTAMP:20261119T120315Z
-URL:https://www.rsobhd.net/events/british-open-championship-12/
-SUMMARY:British Open Championship
+UID:7286@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270814
+DTEND;TZID=Europe/London;VALUE=DATE:20270815
+DTSTAMP:20261203T084114Z
+URL:https://www.rsobhd.net/events/fergus-scottish-festival-open-championsh
+ ip-11/
+SUMMARY:Fergus Scottish Festival Open Championship
 DESCRIPTION:
 CATEGORIES:Championship
-LOCATION:.\, .\, Musselburgh\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Musselburgh\, United Ki
- ngdom;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7200@rsobhd.net
@@ -1004,6 +1986,19 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Dunoon\, United Kingdom
  ;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7203@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270828
+DTEND;TZID=Europe/London;VALUE=DATE:20270829
+DTSTAMP:20261119T122853Z
+URL:https://www.rsobhd.net/events/argyllshire-closed-championship-4/
+SUMMARY:Argyllshire Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, Dunoon\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Dunoon\, United Kingdom
+ ;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7204@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270828
 DTEND;TZID=Europe/London;VALUE=DATE:20270829
@@ -1017,17 +2012,33 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Dunoon\, United Kingdom
  ;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
-UID:7203@rsobhd.net
-DTSTART;TZID=Europe/London;VALUE=DATE:20270828
-DTEND;TZID=Europe/London;VALUE=DATE:20270829
-DTSTAMP:20261119T122853Z
-URL:https://www.rsobhd.net/events/argyllshire-closed-championship-4/
-SUMMARY:Argyllshire Closed Championship
+UID:7226@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270904
+DTEND;TZID=Europe/London;VALUE=DATE:20270905
+DTSTAMP:20261202T062412Z
+URL:https://www.rsobhd.net/events/western-united-states-open-championship-
+ 6/
+SUMMARY:Western United States Open Championship
 DESCRIPTION:
 CATEGORIES:Championship
-LOCATION:.\, .\, Dunoon\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Dunoon\, United Kingdom
- ;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7293@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270905
+DTEND;TZID=Europe/London;VALUE=DATE:20270906
+DTSTAMP:20261203T085639Z
+URL:https://www.rsobhd.net/events/caledonian-club-of-san-francisco-scottis
+ h-national-dance-premiership-5/
+SUMMARY:Caledonian Club of San Francisco Scottish National Dance Premiershi
+ p
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7181@rsobhd.net
@@ -1045,6 +2056,19 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Forfar\, United Kingdom
  ;X-APPLE-RADIUS=100;X-TITLE=Reid Hall:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7182@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270918
+DTEND;TZID=Europe/London;VALUE=DATE:20270919
+DTSTAMP:20261119T120611Z
+URL:https://www.rsobhd.net/events/kingdom-of-fife-closed-championship-9/
+SUMMARY:Kingdom of Fife Closed Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, Glenrothes\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Glenrothes\, United Kin
+ gdom;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7183@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270918
 DTEND;TZID=Europe/London;VALUE=DATE:20270919
@@ -1058,17 +2082,31 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Glenrothes\, United Kin
  gdom;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
-UID:7182@rsobhd.net
+UID:7256@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20270918
 DTEND;TZID=Europe/London;VALUE=DATE:20270919
-DTSTAMP:20261119T120611Z
-URL:https://www.rsobhd.net/events/kingdom-of-fife-closed-championship-9/
-SUMMARY:Kingdom of Fife Closed Championship
+DTSTAMP:20261202T145717Z
+URL:https://www.rsobhd.net/events/new-england-open-championship-12/
+SUMMARY:New England Open Championship
 DESCRIPTION:
 CATEGORIES:Championship
-LOCATION:.\, .\, Glenrothes\, United Kingdom
-X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Glenrothes\, United Kin
- gdom;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7311@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20270919
+DTEND;TZID=Europe/London;VALUE=DATE:20270920
+DTSTAMP:20261203T091151Z
+URL:https://www.rsobhd.net/events/white-mountain-scottish-national-dance-p
+ remiership-5/
+SUMMARY:White Mountain Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, United States
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United States;X-APP
+ LE-RADIUS=100;X-TITLE=.:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
 UID:7205@rsobhd.net
@@ -1110,6 +2148,20 @@ X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United Kingdom;X-AP
  PLE-RADIUS=100;X-TITLE=Memorial Hall:geo:0,0
 END:VEVENT
 BEGIN:VEVENT
+UID:7298@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20271002
+DTEND;TZID=Europe/London;VALUE=DATE:20271003
+DTSTAMP:20261203T090052Z
+URL:https://www.rsobhd.net/events/solway-scottish-national-dance-premiersh
+ ip-5/
+SUMMARY:Solway Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, United Kingdom
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, United Kingdom;X-AP
+ PLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
 UID:7185@rsobhd.net
 DTSTART;TZID=Europe/London;VALUE=DATE:20271003
 DTEND;TZID=Europe/London;VALUE=DATE:20271004
@@ -1148,6 +2200,63 @@ CATEGORIES:Championship
 LOCATION:.\, .\, Inverness\, United Kingdom
 X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, Inverness\, United King
  dom;X-APPLE-RADIUS=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7287@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20271016
+DTEND;TZID=Europe/London;VALUE=DATE:20271017
+DTSTAMP:20261203T084322Z
+URL:https://www.rsobhd.net/events/canadas-capital-city-open-championship-9
+ /
+SUMMARY:Canada's Capital City Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7288@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20271023
+DTEND;TZID=Europe/London;VALUE=DATE:20271024
+DTSTAMP:20261203T084411Z
+URL:https://www.rsobhd.net/events/atlantic-canada-open-championship-10/
+SUMMARY:Atlantic Canada Open Championship
+DESCRIPTION:
+CATEGORIES:Championship
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7307@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20271024
+DTEND;TZID=Europe/London;VALUE=DATE:20271025
+DTSTAMP:20261203T090841Z
+URL:https://www.rsobhd.net/events/maritime-scottish-national-dance-premier
+ ship-3/
+SUMMARY:Maritime Scottish National Dance Premiership
+DESCRIPTION:
+CATEGORIES:Scottish National Dance Premiership
+LOCATION:.\, .\, .\, Canada
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=.\, .\, Canada;X-APPLE-RADI
+ US=100;X-TITLE=.:geo:0,0
+END:VEVENT
+BEGIN:VEVENT
+UID:7312@rsobhd.net
+DTSTART;TZID=Europe/London;VALUE=DATE:20271030
+DTEND;TZID=Europe/London;VALUE=DATE:20271031
+DTSTAMP:20261203T092815Z
+URL:https://www.rsobhd.net/events/tayport-dancing-competition-3/
+SUMMARY:Tayport Dancing Competition
+DESCRIPTION:Entry form\; Tayport Dancing Competition 30.10.27
+CATEGORIES:Competition
+LOCATION:Blyth Hall\, Blyth Street\, Newport on Tay\, DD6 8DB\, United King
+ dom
+GEO:56.439887;-2.9412949000000026
+X-APPLE-STRUCTURED-LOCATION;VALUE=URI;X-ADDRESS=Blyth Street\, Newport on T
+ ay\, DD6 8DB\, United Kingdom;X-APPLE-RADIUS=100;X-TITLE=Blyth Hall:geo:56
+ .439887,-2.9412949000000026
 END:VEVENT
 BEGIN:VEVENT
 UID:7218@rsobhd.net
